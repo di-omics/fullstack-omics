@@ -1,0 +1,3 @@
+[submodule "autonomous-scWGS/vendor-wgs"]
+	path = autonomous-scWGS/vendor-wgs
+	url = https://the vendor's pipeline repository.git

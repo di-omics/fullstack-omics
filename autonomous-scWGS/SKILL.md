@@ -79,13 +79,15 @@ checkpoints (see below). `--operator humanoid` routes bench tasks through the ex
 humanoid ops layer.
 
 ### 4. Result (`autoscwgs/result/`)
-Sequencing analysis via **WGS analysis WGS analysis** (the vendor Nextflow pipeline for whole-genome sequencing /
-whole-genome amplification data, `github.com/the vendor/vendor-wgs`): Sentieon BWA MEM -> LocusCollector+Dedup -> BQSR ->
-DNAScope (whole-genome amplification-corrected `the vendor amplification model` model) or Haplotyper -> SnpEff/ClinVar/dbSNP -> Sentieon
-metrics -> VCFeval (GIAB only) -> MultiQC. The stage generates the WGS analysis `input.csv` (one row
-per sorted single-cell library) and `run_vendor_wgs.sh` (the exact `nextflow run main.nf` command
-with genome/platform/model/resources). External deps (Java, Nextflow, Docker, AWS CLI,
-Sentieon license) are preflighted and marked (not bundled). Values from `src: [C]` WGS analysis README.
+Sequencing analysis via **WGS analysis WGS analysis**, **included as a git submodule** at
+`vendor-wgs/` pinned to release **2.1.0** (`github.com/the vendor/vendor-wgs`; the vendor-proprietary
+license, referenced not redistributed -- `git submodule update --init --recursive` to fetch).
+Pipeline: Sentieon BWA MEM -> LocusCollector+Dedup -> BQSR -> DNAScope (whole-genome amplification-corrected
+`the vendor amplification model` model) or Haplotyper -> SnpEff/ClinVar/dbSNP -> Sentieon metrics -> VCFeval
+(GIAB only) -> MultiQC. The stage generates the WGS analysis `input.csv` (one row per sorted
+single-cell library) and `run_vendor_wgs.sh` (inits the submodule, then runs `nextflow run
+vendor-wgs/main.nf` with genome/platform/model/resources). External deps (Java, Nextflow, Docker,
+AWS CLI, Sentieon license) are preflighted and marked (not bundled). Values from `src: [C]`.
 
 ## QC gates + tacit guards (baked in)
 

@@ -22,10 +22,16 @@ NEBNext(R) is a registered trademark of New England Biolabs, Inc.
 
 ### [C] Sequencing analysis -- the vendor platform the vendor WGS pipeline
 > the vendor Genomics. *the vendor WGS pipeline* Nextflow pipeline. `https://the vendor's pipeline repository`
-> (release 2.1.0). See that repository's own LICENSE.
+> (release 2.1.0). **the vendor proprietary LICENSE** (Terms & Conditions), NOT open source.
 
-The `result/` stage generates the vendor WGS pipeline `input.csv` and `nextflow run` command; it does
-not redistribute the pipeline. the vendor WGS pipeline requires Sentieon (commercial).
+the vendor WGS pipeline is **included as a git submodule** at `autonomous-scWGS/vendor-wgs`, pinned to release
+2.1.0 (see `.gitmodules`). A submodule stores only a **pointer** to the vendor's public repo
+at that commit -- this repository does **not** copy or redistribute the vendor's code, and no
+the vendor WGS pipeline files are committed here. Fetching it (`git submodule update --init --recursive`)
+downloads it from the vendor directly, subject to **the vendor's own license/terms**. Running it
+additionally requires a **Sentieon** license (commercial; eval/pass-through via a the vendor
+helpdesk ticket). The `result/` stage generates the `input.csv` + `run_vendor_wgs.sh` that drive
+this included pipeline.
 
 ### Sort -- BD FACS Melody
 > BD Biosciences. BD FACS Melody cell sorter (driven by BD FACSChorus).

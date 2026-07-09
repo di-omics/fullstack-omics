@@ -312,6 +312,9 @@ analysis:
   pipeline: "the vendor platform the vendor WGS pipeline"                 # src: [C]
   repo: "https://the vendor's pipeline repository"    # src: [C]
   entrypoint: "nextflow run main.nf"            # src: [C]
+  included_as: "git submodule (pinned to release 2.1.0)"   # vendored by reference; see .gitmodules
+  submodule_path: "autonomous-scWGS/vendor-wgs"     # relative to the fullstack-omics repo root
+  pin: "2.1.0"                                   # the vendor release tag the submodule points at
   # Pipeline steps + tools (src: [C] Pipeline Overview).
   steps:
     - "SENTIEON BWA MEM: map reads to reference"                        # src: [C]
