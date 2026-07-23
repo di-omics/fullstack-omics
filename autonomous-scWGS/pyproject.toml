@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "di" }]
-keywords = ["single-cell", "WGS", "WGS preparation", "whole-genome sequencing", "NEBNext", "FACS", "PyLabRobot", "liquid handler", "lab-automation"]
+keywords = ["single-cell", "WGS", "whole-genome-amplification", "NEBNext", "FACS", "PyLabRobot", "liquid handler", "lab-automation"]
 dependencies = [
     "pylabrobot>=0.2.0",
     "pyyaml>=6.0",

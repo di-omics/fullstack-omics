@@ -16,7 +16,7 @@ meta:
   method: "Rhodamine B fluorescence pipetting-precision check"
   metric: "per-well CV across replicate dispenses -> READY vs NEEDS_CALIBRATION"
   required: true
-  applies_to: "liquid handler (all reagent additions in whole-genome sequencing WGA + NEBNext libprep)"
+  applies_to: "liquid handler (all reagent additions in whole-genome amplification + NEBNext libprep)"
 
 # -----------------------------------------------------------------------------
 # Rhodamine B working solution.  Rhodamine B MW ~= 479 g/mol.
