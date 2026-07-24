@@ -1,17 +1,19 @@
-"""Operator abstraction: a human or a humanoid robot as the bench ops person."""
+"""Human-review abstraction for simulation artifacts."""
 
 from .operator import (
-    LabOperator,
     HumanOperator,
     HumanoidOperator,
+    LabOperator,
     OperatorAction,
+    ReviewOperator,
     make_operator,
 )
 
 __all__ = [
-    "LabOperator",
     "HumanOperator",
     "HumanoidOperator",
+    "LabOperator",
     "OperatorAction",
+    "ReviewOperator",
     "make_operator",
 ]
