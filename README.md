@@ -2,7 +2,7 @@
 
 > RESEARCH USE ONLY - not clinically validated.
 
-Two method-agnostic, simulation-only workflow models:
+2 method-agnostic, simulation-only workflow models:
 
 | Module | Public scope |
 |---|---|
@@ -19,4 +19,15 @@ Each module includes a deterministic simulator, functional procurement checklist
 planning brief, command-line entry points, and tests. Hardware requests fail closed
 unless a local validated profile explicitly names a laboratory-owned adapter.
 
-See the module READMEs for usage. Code is licensed under the MIT License.
+## Quickstart
+
+```bash
+cd autonomous-scRNAseq   # or autonomous-scWGS
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python scripts/run_all.py --n 16
+python tests/test_end_to_end.py
+```
+
+See the module READMEs for details. Code is licensed under the MIT License.
