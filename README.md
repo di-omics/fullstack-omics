@@ -32,4 +32,8 @@ python scripts/run_all.py --n 16
 python tests/test_end_to_end.py
 ```
 
+`run_all.py` prints each workflow state and a check line such as
+`[PASS] synthetic workflow quality: 16/16 simulated samples at or above the unitless demonstration boundary`,
+and writes its files to `output/`.
+
 See the module READMEs for details. Code is licensed under the MIT License.
