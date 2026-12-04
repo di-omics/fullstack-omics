@@ -1,5 +1,7 @@
 # fullstack-omics
 
+[![ci](https://github.com/di-omics/fullstack-omics/actions/workflows/ci.yml/badge.svg)](https://github.com/di-omics/fullstack-omics/actions/workflows/ci.yml)
+
 > RESEARCH USE ONLY - not clinically validated.
 
 2 method-agnostic, simulation-only workflow models:
