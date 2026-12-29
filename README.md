@@ -9,8 +9,9 @@ whole-genome sequencing ([`autonomous-scWGS/`](autonomous-scWGS)).
 
 Simulation only. The simulators send no instrument commands, and the repository
 holds no lab method: no wet-lab recipe, volumes, supplier selection, control-plate
-map, acceptance threshold or hardware program. The scores are seeded random
-numbers with no units. They exercise the orchestration and reporting code and
+map, acceptance threshold or hardware program. The per-sample scores are seeded
+random numbers and the readiness scores are fixed values from the config files.
+None of them has a unit. They exercise the orchestration and reporting code and
 measure nothing.
 
 > RESEARCH USE ONLY - not clinically validated.
