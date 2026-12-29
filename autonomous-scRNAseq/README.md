@@ -1,4 +1,4 @@
-# Autonomous scRNA-seq
+# scRNA-seq workflow simulator
 
 > RESEARCH USE ONLY - not clinically validated.
 

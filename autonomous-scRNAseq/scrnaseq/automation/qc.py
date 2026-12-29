@@ -28,10 +28,6 @@ class QCReport:
         self.results.append(result)
         return result
 
-    @property
-    def any_fail(self) -> bool:
-        return False
-
 
 def gate_synthetic_quality(scores: list[float], boundary: float) -> QCResult:
     """Label unitless simulator outputs; this is not a laboratory acceptance gate."""

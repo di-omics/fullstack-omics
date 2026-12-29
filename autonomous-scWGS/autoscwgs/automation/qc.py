@@ -28,10 +28,6 @@ class QCReport:
         self.results.append(result)
         return result
 
-    @property
-    def any_fail(self) -> bool:
-        return False
-
 
 def gate_synthetic_quality(
     sample_ids: list[str],

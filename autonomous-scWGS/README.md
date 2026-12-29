@@ -1,4 +1,4 @@
-# Autonomous single-cell WGS
+# Single-cell WGS workflow simulator
 
 > RESEARCH USE ONLY - not clinically validated.
 
